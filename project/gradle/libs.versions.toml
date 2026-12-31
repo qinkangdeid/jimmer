@@ -35,6 +35,8 @@ sqlserver = "12.4.2.jre11"
 slf4j = "1.7.36"
 spring = "5.3.20"
 springBoot = "2.7.0"
+springBoot3 = "3.5.0"
+springBoot4 = "4.0.0"
 springGraphql = "1.0.0"
 springdoc = "1.7.0"
 hibernateValitation = "8.0.5.Final"
@@ -136,6 +138,24 @@ spring-boot-starter-json = { group = "org.springframework.boot", name = "spring-
 spring-boot-starter-web = { group = "org.springframework.boot", name = "spring-boot-starter-web", version.ref = "springBoot" }
 spring-boot-starter-validation = { group = "org.springframework.boot", name = "spring-boot-starter-validation", version.ref = "springBoot" }
 spring-boot-starter-test = { group = "org.springframework.boot", name = "spring-boot-starter-test", version.ref = "springBoot" }
+
+spring-boot3-dependencies = { group = "org.springframework.boot", name = "spring-boot-dependencies", version.ref = "springBoot3" }
+spring-boot3-starter-jdbc = { group = "org.springframework.boot", name = "spring-boot-starter-jdbc", version.ref = "springBoot3" }
+spring-boot3-starter-web = { group = "org.springframework.boot", name = "spring-boot-starter-web", version.ref = "springBoot3" }
+spring-data3-commons = { group = "org.springframework.data", name = "spring-data-commons", version.ref = "springBoot3" }
+
+spring-boot4-dependencies = { group = "org.springframework.boot", name = "spring-boot-dependencies", version.ref = "springBoot4" }
+spring-boot4-starter-jdbc = { group = "org.springframework.boot", name = "spring-boot-starter-jdbc", version.ref = "springBoot4" }
+spring-boot4-starter-webmvc = { group = "org.springframework.boot", name = "spring-boot-starter-webmvc", version.ref = "springBoot4" }
+spring-boot4-starter-jackson = { group = "org.springframework.boot", name = "spring-boot-starter-jackson", version.ref = "springBoot4" }
+spring-data4-commons = { group = "org.springframework.data", name = "spring-data-commons", version.ref = "springBoot4" }
+
+spring-boot-starter-web-bom = { group = "org.springframework.boot", name = "spring-boot-starter-web" }
+spring-boot-starter-webmvc-bom = { group = "org.springframework.boot", name = "spring-boot-starter-webmvc" }
+spring-boot-starter-webmvc-test-bom = { group = "org.springframework.boot", name = "spring-boot-starter-webmvc-test" }
+spring-boot-starter-jackson-bom = { group = "org.springframework.boot", name = "spring-boot-starter-jackson" }
+spring-boot-starter-validation-bom = { group = "org.springframework.boot", name = "spring-boot-starter-validation" }
+spring-boot-starter-test-bom = { group = "org.springframework.boot", name = "spring-boot-starter-test" }
 
 spring-data-commons = { group = "org.springframework.data", name = "spring-data-commons", version.ref = "springBoot" }
 spring-data-redis = { group = "org.springframework.data", name = "spring-data-redis", version.ref = "springBoot" }

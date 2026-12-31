@@ -1,0 +1,2 @@
+org.springframework.boot.sql.init.dependency.DependsOnDatabaseInitializationDetector=\
+org.babyfish.jimmer.spring.cfg.JimmerDependsOnDatabaseInitializationDetector

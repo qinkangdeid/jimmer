@@ -19,7 +19,10 @@ dependencies {
         api(projects.jimmerDdlCompiler)
         api(projects.jimmerKsp)
         api(projects.jimmerMapstructApt)
-        api(projects.jimmerSpringBootStarter)
+        api(projects.jimmerSpring.jimmerSpringCommon)
+        api(projects.jimmerSpring.jimmerSpringBootStarter)
+        api(projects.jimmerSpring.jimmerSpringBoot3Starter)
+        api(projects.jimmerSpring.jimmerSpringBoot4Starter)
         api(projects.jimmerSql)
         api(projects.jimmerSqlKotlin)
     }
